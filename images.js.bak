@@ -1,0 +1,18 @@
+// Paste an image link between the quotes, save, then press Ctrl+F5.
+const IMAGES = {
+  "Speed Circular Racer": "",
+  "Moto Racing Club": "",
+  "Desert Racing": "",
+  "Monster Truck Sky Racing": "",
+  "Drag Race!": "",
+  "Army Tank Driving Simulation Game": "",
+  "Motorbike": "",
+  "Sky Bike Stunt 3D": "",
+  "Trial 2 Player Moto Racing": "",
+  "Motorbike Simulator Stunt Racing": "",
+  "2 Player Moto Racing": "",
+  "Race Burnout Drift": "",
+  "Pixel Crash 3D": "",
+  "Wrecked": "",
+  "Real Drift Racing": "",
+};
